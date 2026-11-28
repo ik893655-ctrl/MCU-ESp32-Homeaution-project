@@ -1,0 +1,8 @@
+{
+  "name":"esp32-user-admin-control",
+  "version":"2.0.0",
+  "description":"Master/Admin/User login monitoring and ESP32 relay control system",
+  "main":"server.js",
+  "scripts":{"start":"node server.js","dev":"node server.js"},
+  "dependencies":{"bcryptjs":"^3.0.2","express":"^5.1.0","express-session":"^1.18.2","sql.js":"^1.13.0"}
+}
